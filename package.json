@@ -4,6 +4,7 @@
   "description": "Bonsai Archimedes 2D HTML5 Canvas physics puzzle game",
   "private": true,
   "scripts": {
+    "build": "echo Static site ready",
     "start": "node bonsai-archimedes/server.js",
     "dev": "node bonsai-archimedes/server.js"
   }
